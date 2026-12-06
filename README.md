@@ -1,1 +1,1 @@
-# Multi-feature script for one game (multi-place set) called "Garden Tower Defense". :)
+# OUTDATED, PROBABLY DISCONTINUED (was for Garden Tower Defense)
